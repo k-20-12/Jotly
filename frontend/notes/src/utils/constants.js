@@ -1,1 +1,1 @@
-export const BASE_URL = 'http://localhost:8000' //backend url
+export const BASE_URL = 'https://jotly-b.onrender.com' //backend url
